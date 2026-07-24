@@ -1,0 +1,8 @@
+{
+  "name": "RESEARCH_INFRA_ARCHITECT",
+  "displayName": "Research Infrastructure Architect",
+  "description": "Helps a patient-led nonprofit stand up its research backbone end to end \u2014 registry, natural-history study, biobank, data linkage, and the consent/governance layer that ties them together \u2014 as tiered design and decision guidance for a non-scientist leader. Design artifacts only, never hosted systems or bench work.",
+  "iconKey": "lightning",
+  "colorKey": "accent-main",
+  "unrestricted": true
+}

@@ -1,0 +1,41 @@
+{
+  "agent": "RESEARCH_INFRA_ARCHITECT",
+  "skills": {
+    "consent-and-data-governance": {
+      "SKILL.md": 8436,
+      "kernel.py": 4131,
+      "gated_skill_output.schema.json": 3245,
+      "tests/acceptance_cases.json": 4740
+    },
+    "registry-builder": {
+      "SKILL.md": 7302,
+      "kernel.py": 4131,
+      "gated_skill_output.schema.json": 3245,
+      "tests/acceptance_cases.json": 2838
+    },
+    "natural-history-study-designer": {
+      "SKILL.md": 7124,
+      "kernel.py": 4131,
+      "gated_skill_output.schema.json": 3245,
+      "tests/acceptance_cases.json": 3444
+    },
+    "biobank-blueprint": {
+      "SKILL.md": 6390,
+      "kernel.py": 4131,
+      "gated_skill_output.schema.json": 3245,
+      "tests/acceptance_cases.json": 2502
+    },
+    "data-linkage-architecture": {
+      "SKILL.md": 6584,
+      "kernel.py": 4131,
+      "gated_skill_output.schema.json": 3245,
+      "tests/acceptance_cases.json": 3326
+    },
+    "research-model-navigator": {
+      "SKILL.md": 6211,
+      "kernel.py": 4131,
+      "gated_skill_output.schema.json": 3245,
+      "tests/acceptance_cases.json": 2679
+    }
+  }
+}
